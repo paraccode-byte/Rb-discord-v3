@@ -1,0 +1,10 @@
+┣➤ *.stikermenu*
+┣➤ *.stikeranim*
+┣➤ *.stikerjkt*
+┣➤ *.stikerjmk*
+┣➤ *.stikerwowo*
+┣➤ *.stikerrandom*
+┣➤ *.stikerpp*
+┣➤ *.img2stiker*
+┣➤ *.text2stiker*
+┣➤ *.vidio2stiker*
